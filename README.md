@@ -64,7 +64,7 @@
     <img src="https://www.iconpacks.net/icons/1/free-linkedin-icon-130-thumb.png" height="56" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://codeforces.com/profile/mohaamedahmed204">
+  <a href="https://codeforces.com/profile/_Carrots_">
     <img src="https://cdn.iconscout.com/icon/free/png-256/free-code-forces-logo-icon-svg-png-download-2944796.png" height="56" alt="Codeforces" />
   </a>
 </p>
